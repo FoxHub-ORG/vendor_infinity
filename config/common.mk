@@ -276,6 +276,11 @@ PRODUCT_ARTIFACT_PATH_REQUIREMENT_ALLOWED_LIST += \
 PRODUCT_COPY_FILES += \
     vendor/infinity/prebuilt/common/bin/wipe-frp.sh:$(TARGET_COPY_OUT_RECOVERY)/root/system/bin/wipe-frp
 
+# FluidOS first-run experience for Xiaomi Pad 6.
+ifeq ($(TARGET_PRODUCT),infinity_pipa)
+PRODUCT_PACKAGES += FluidSetupWizard
+endif
+
 # Gamespace
  PRODUCT_PACKAGES += \
      GameSpace
