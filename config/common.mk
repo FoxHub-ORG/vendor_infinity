@@ -278,7 +278,7 @@ PRODUCT_COPY_FILES += \
 
 # FluidOS first-run experience for Xiaomi Pad 6.
 ifeq ($(TARGET_PRODUCT),infinity_pipa)
-PRODUCT_PACKAGES += FluidSetupWizard
+PRODUCT_PACKAGES += FluidSetupWizard AxPcMode
 endif
 
 # Gamespace
